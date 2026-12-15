@@ -277,7 +277,7 @@ body::after {
   border-right: 3px solid var(--ink-dark);
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  height: 100%;
 }
 
 /* Notebook lines for editor panel */
@@ -1005,6 +1005,17 @@ body::after {
   background: var(--doodle-orange);
 }
 
+/* Visitor count at the end of the editor (shown by script.js once it loads) */
+.visit-count {
+  font-family: "Indie Flower", cursive;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--ink-medium);
+  opacity: 0.8;
+  text-align: center;
+  transform: rotate(-0.5deg);
+}
+
 /* Preview Panel */
 .preview-panel {
   position: relative;
@@ -1461,7 +1472,8 @@ body::after {
     border: none;
   }
 
-  .editor-panel {
+  .editor-panel,
+  .visit-count {
     display: none;
   }
 
